@@ -1,0 +1,64 @@
+# .gitignore for Lascar Volcano Mission Planning
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated outputs (optional - comment out if you want to track these)
+# *.png
+# *.txt
+# figures/
+
+# Data files (keep GeoTIFF but ignore large downloads)
+*.tar.gz
+*.zip
+rasters_*.tar.gz
+
+# Logs
+*.log
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Project specific
+sitl/
+ardupilot/
+refer/
+VTOL_*.md
+VTOL_*.txt
+vtol_demo.py
