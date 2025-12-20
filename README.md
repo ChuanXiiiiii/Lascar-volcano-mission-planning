@@ -280,15 +280,7 @@ For questions or collaboration:
 
 ---
 
-## Acknowledgments
-
-- SRTM elevation data: NASA Shuttle Radar Topography Mission
-- Plume modeling: Based on Riddell et al. (2025) framework
-- Volcanic context: Lascar Volcano monitoring campaigns
-
----
-
-## 📚 Citations
+## Citations
 
 If you use this work in your research, please cite:
 
