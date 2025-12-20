@@ -77,7 +77,6 @@ pip install -r requirements.txt
 pip install tifffile imagecodecs rasterio
 ```
 
-**Note:** GeoTIFF terrain data (`data/output_SRTMGL1.tif`) is automatically loaded from the `data/` folder using relative paths.
 
 ### 2. Run Arc Scanning
 
