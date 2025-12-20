@@ -18,13 +18,13 @@ Both algorithms are terrain-aware, wind-adaptive, and validated using real SRTM 
 
 ## Key Features
 
- **Real Terrain Integration**: Uses SRTM GeoTIFF data for collision avoidance
- **Wind Field Modeling**: Adaptive path adjustment based on prevailing winds
- **Plume Coverage Analysis**: Classifies sampling points by zone (core/transition/edge)
- **Energy Budget Calculation**: Estimates flight time and battery consumption
- **VTOL Optimization** (Optional): Fixed-wing quadplane energy and mode management
- **3D Visualization**: Publication-ready figures for mission planning
-- ✅ **ArduPilot Compatible**: Exports waypoint files for autopilot systems
+-  **Real Terrain Integration**: Uses SRTM GeoTIFF data for collision avoidance
+-  **Wind Field Modeling**: Adaptive path adjustment based on prevailing winds
+-  **Plume Coverage Analysis**: Classifies sampling points by zone (core/transition/edge)
+-  **Energy Budget Calculation**: Estimates flight time and battery consumption
+-  **VTOL Optimization** (Optional): Fixed-wing quadplane energy and mode management
+-  **3D Visualization**: Publication-ready figures for mission planning
+-  **ArduPilot Compatible**: Exports waypoint files for autopilot systems
 
 ---
 
