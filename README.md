@@ -5,7 +5,7 @@
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-## 📋 Overview
+## Overview
 
 This repository contains autonomous path planning algorithms developed for volcanic gas sampling missions at Lascar Volcano, Chile. Two complementary strategies are implemented:
 
@@ -16,14 +16,14 @@ Both algorithms are terrain-aware, wind-adaptive, and validated using real SRTM 
 
 ---
 
-## 🎯 Key Features
+## Key Features
 
-- ✅ **Real Terrain Integration**: Uses SRTM GeoTIFF data for collision avoidance
-- ✅ **Wind Field Modeling**: Adaptive path adjustment based on prevailing winds
-- ✅ **Plume Coverage Analysis**: Classifies sampling points by zone (core/transition/edge)
-- ✅ **Energy Budget Calculation**: Estimates flight time and battery consumption
-- ✅ **VTOL Optimization** (Optional): Fixed-wing quadplane energy and mode management
-- ✅ **3D Visualization**: Publication-ready figures for mission planning
+ **Real Terrain Integration**: Uses SRTM GeoTIFF data for collision avoidance
+ **Wind Field Modeling**: Adaptive path adjustment based on prevailing winds
+ **Plume Coverage Analysis**: Classifies sampling points by zone (core/transition/edge)
+ **Energy Budget Calculation**: Estimates flight time and battery consumption
+ **VTOL Optimization** (Optional): Fixed-wing quadplane energy and mode management
+ **3D Visualization**: Publication-ready figures for mission planning
 - ✅ **ArduPilot Compatible**: Exports waypoint files for autopilot systems
 
 ---
@@ -57,7 +57,7 @@ lascar-volcano-mission-planning/
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Installation
 
@@ -140,7 +140,7 @@ python vtol_algorithm_comparison.py
 
 ---
 
-## 🏗️ Architecture Overview
+## Architecture Overview
 
 The codebase follows a clean separation of concerns:
 
@@ -179,7 +179,7 @@ For detailed architecture information, see `ARCHITECTURE_REFACTORING.md`.
 
 ---
 
-## 📊 Algorithm Comparison
+## Algorithm Comparison
 
 | Metric                  | Arc Scanning | Layered Spiral |
 |-------------------------|--------------|----------------|
@@ -192,7 +192,7 @@ For detailed architecture information, see `ARCHITECTURE_REFACTORING.md`.
 
 ---
 
-## 🌋 Mission Parameters
+## Mission Parameters
 
 **Target:** Lascar Volcano, Chile
 - **Coordinates:** 23.37°S, 67.73°W
@@ -207,7 +207,7 @@ For detailed architecture information, see `ARCHITECTURE_REFACTORING.md`.
 
 ---
 
-## 📖 Scientific Background
+## Scientific Background
 
 This work supports volcanic gas monitoring research, particularly:
 - SO₂ and CO₂ flux quantification
@@ -218,7 +218,7 @@ The algorithms implement terrain-aware path planning with adaptive wind correcti
 
 ---
 
-## 🛠️ Technical Details
+## Technical Details
 
 ### Dependencies
 
@@ -252,7 +252,7 @@ SPIRAL_RADIUS_MAX = 3000 # Maximum spiral extent (m)
 
 ---
 
-## 📸 Example Outputs
+## Example Outputs
 
 ### Arc Scanning
 ![Arc Scanning 3D](figures/arc_scanning_3d_visualization.png)
@@ -265,28 +265,23 @@ SPIRAL_RADIUS_MAX = 3000 # Maximum spiral extent (m)
 
 ---
 
-## 🤝 Contributing
 
-Contributions are welcome! Please feel free to submit a Pull Request.
-
----
-
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
-## 📧 Contact
+## Contact
 
 For questions or collaboration:
 - **Project Lead:** Ziyan Lei
-- **Institution:** University of Bristol, School of Civil, Aerospace and Design Engineering
+- **Institution:** University of Bristol, School of Engineering Mathematics and Technology
 - **Course:** Aerial Robotics (AENGM0073)
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - SRTM elevation data: NASA Shuttle Radar Topography Mission
 - Plume modeling: Based on Riddell et al. (2025) framework
@@ -301,10 +296,10 @@ If you use this work in your research, please cite:
 ```bibtex
 @software{lascar_mission_planning_2025,
   author = {Lei, Ziyan},
-  title = {Autonomous UAV Mission Planning for Lascar Volcano Gas Sampling},
+  title = {Autonomous UAV-Based Sampling and Monitoring Field Campaign Plan for Lascar Volcano, Chile},
   year = {2025},
   institution = {University of Bristol},
-  url = {https://github.com/yourusername/lascar-volcano-mission-planning}
+  url = {https://github.com/ChuanXiiiiii/Lascar-volcano-mission-planning}
 }
 ```
 
